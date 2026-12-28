@@ -26,9 +26,9 @@ AI 在学术写作、文献综述和论文改写中，往往只能依靠搜索�
 ```text
 your-paper-project/
 ├── paper-reference/
-│   ├── lin.pdf
-│   ├── cho.pdf
-│   └── Guan.pdf
+│   ├── paper1.pdf
+│   ├── paper2.pdf
+│   └── paper3.pdf
 └── ...
 ```
 
